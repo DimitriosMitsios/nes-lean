@@ -91,7 +91,7 @@ end
 -- statement from "PROOF/NesProofs/Specs/SecondaryInterrupts.lean:40-41"
 section
 namespace NesProofs
-/-- While the NMI line stays asserted at every cycle, a CPU core with no NMI edge latched, no NMI poll latched and no NMI sequence requested stays in that state for any number of cycles, so no new NMI is taken. -/
+/-- While the NMI line stays asserted at every cycle, a CPU core that has already seen the line high, with no NMI edge latched, no NMI poll latched and no NMI sequence requested, stays in that state for any number of cycles, so no new NMI is taken. -/
 theorem hj_quiet_run : NesSpec.hj_quiet_run := sorry
 end NesProofs
 end

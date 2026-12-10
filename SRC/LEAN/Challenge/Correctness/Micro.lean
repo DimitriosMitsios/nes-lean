@@ -5,7 +5,7 @@ import Challenge.Definitions.CODE_Nes_Cpu_Micro
 section
 namespace Nes
 namespace Cpu
-/-- For each of the 256 opcodes, the base cycle count obtained by counting its micro-program steps equals the base cycle count listed in the decode table. -/
+/-- For each of the 256 opcodes, the base cycle count derived from its micro-program (the opcode fetch plus its micro-operations, not counting branch-taken penalties or the conditional page-crossing fix-up) equals the cycle count listed in the decode table. -/
 theorem baseCycles_eq : ∀ i : Fin 256, baseCycles (decodeFin i) = (decodeFin i).cycles.toNat := sorry
 end Cpu
 end Nes
