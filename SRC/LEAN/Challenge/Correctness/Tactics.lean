@@ -631,3 +631,29 @@ end FlagLemmas
 end Hoare
 end Nes
 end
+
+-- statement from "PROOF/NesProofs/Hoare/Tactics.lean:273-277"
+section
+namespace Nes
+namespace Hoare
+open Nes Nes.Cpu Nes.Cpu.Proofs
+/-- For example, the two-instruction program LDA #5; STA $10 placed at $8000 runs from $8000 to $8004 on a CPU that is not halted, leaves 5 at memory address $10, and takes exactly 5 cycles. -/
+theorem ex_lda_sta_cycles :
+    CTriple (fun s m => s.halted = false ∧ codeAt m 0x8000 exCode) 0x8000 0x8004
+      (fun _ m => m.read 0x10 = 5) 5 := sorry
+end Hoare
+end Nes
+end
+
+-- statement from "PROOF/NesProofs/Hoare/Tactics.lean:267-271"
+section
+namespace Nes
+namespace Hoare
+open Nes Nes.Cpu Nes.Cpu.Proofs
+/-- For example, the two-instruction program LDA #5; STA $10 placed at $8000 runs from $8000 to $8004 on a CPU that is not halted and leaves 5 at memory address $10. -/
+theorem ex_lda_sta_run :
+    Triple (fun s m => s.halted = false ∧ codeAt m 0x8000 exCode) 0x8000 0x8004
+      (fun _ m => m.read 0x10 = 5) := sorry
+end Hoare
+end Nes
+end
