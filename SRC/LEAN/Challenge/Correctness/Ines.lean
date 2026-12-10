@@ -1,4 +1,5 @@
-import Challenge.Definitions.CODE.Nes.Cart.Ines
+import Std.Tactic.BVDecide
+import Challenge.Definitions.CODE_Nes_Cart_Ines
 
 -- statement from "PROOF/NesProofs/Cart/Ines.lean:54-55"
 section

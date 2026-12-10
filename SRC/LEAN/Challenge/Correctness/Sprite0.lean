@@ -1,6 +1,6 @@
-import Challenge.Definitions.CODE.Nes.Ppu.Registers
-import Challenge.Definitions.CODE.Nes.Ppu.Step
-import Challenge.Definitions.CODE.Nes.Ppu.Timing
+import Challenge.Definitions.CODE_Nes_Ppu_Registers
+import Challenge.Definitions.CODE_Nes_Ppu_Step
+import Challenge.Definitions.CODE_Nes_Ppu_Timing
 
 -- statement from "PROOF/NesProofs/Ppu/Sprite0.lean:162-163"
 section

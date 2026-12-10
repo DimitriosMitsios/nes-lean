@@ -1,5 +1,5 @@
-import Challenge.Definitions.CODE.Nes.Ppu.Sprites
-import Challenge.Definitions.PROOF.NesProofs.Ppu.Shifter
+import Challenge.Definitions.CODE_Nes_Ppu_Sprites
+import Challenge.Definitions.PROOF_NesProofs_Ppu_Shifter
 
 -- statement from "PROOF/NesProofs/Ppu/StaticFrameBg.lean:163-164"
 section

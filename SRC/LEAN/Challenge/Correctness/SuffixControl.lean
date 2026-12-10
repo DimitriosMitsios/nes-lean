@@ -1,7 +1,7 @@
-import Challenge.Definitions.CODE.Nes.Cpu.Micro
-import Challenge.Definitions.SPEC.NesSpec.Model.Cpu.Refinement.Classes
-import Challenge.Definitions.SPEC.NesSpec.Model.Cpu.Refinement.Core
-import Challenge.Definitions.SPEC.NesSpec.Model.Cpu.Refinement.Prefix
+import Challenge.Definitions.CODE_Nes_Cpu_Micro
+import Challenge.Definitions.SPEC_NesSpec_Model_Cpu_Refinement_Classes
+import Challenge.Definitions.SPEC_NesSpec_Model_Cpu_Refinement_Core
+import Challenge.Definitions.SPEC_NesSpec_Model_Cpu_Refinement_Prefix
 
 -- statement from "PROOF/NesProofs/Cpu/Refinement/SuffixControl.lean:42-46"
 section

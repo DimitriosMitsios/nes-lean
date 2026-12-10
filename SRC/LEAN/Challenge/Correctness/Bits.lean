@@ -1,11 +1,11 @@
-import Challenge.Definitions.CODE.Nes.Prelude.Bits
+import Std.Tactic.BVDecide
+import Challenge.Definitions.CODE_Nes_Prelude_Bits
 
 -- statement from "CODE/Nes/Prelude/Bits.lean:89-93"
 section
 namespace Nes
 namespace Bits
-/-- For two bytes a and m, their true sum is at least 256 (an 8-bit carry occurs) exactly when
-    the wrapped 8-bit sum a + m is smaller than a. -/
+/-- For two bytes a and m, their true sum is at least 256 (an 8-bit carry occurs) exactly when the wrapped 8-bit sum a + m is smaller than a. -/
 theorem smoke_omega (a m : UInt8) : 256 ≤ a.toNat + m.toNat ↔ (a + m).toNat < a.toNat := sorry
 end Bits
 end Nes
