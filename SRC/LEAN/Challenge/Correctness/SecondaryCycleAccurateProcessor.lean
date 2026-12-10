@@ -6,7 +6,9 @@ import Challenge.Definitions.SPEC.NesSpec.SECONDARY_SPECS.CycleAccurateProcessor
 -- statement from "PROOF/NesProofs/Specs/SecondaryCycleAccurateProcessor.lean:8-9"
 section
 namespace NesProofs
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- For every addressing mode, the cycle-by-cycle CPU model runs the operand-fetch phase in the
+    documented number of cycles without changing memory, advances PC past the operand and
+    produces the same address and page-crossing flag as the instruction-level model. -/
 theorem prefix_spec : NesSpec.prefix_spec := sorry
 end NesProofs
 end

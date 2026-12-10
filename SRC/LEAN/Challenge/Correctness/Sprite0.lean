@@ -8,7 +8,7 @@ namespace Nes
 namespace Ppu
 namespace Proofs
 open Nes.Ppu Nes.Ppu.State Nes.Ppu.Render Nes.Ppu.Sprites Nes.Ppu.Bg
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- For any byte a, OR-ing it with 0 does not change whether bit 6 (mask 0x40) is set. -/
 theorem or_zero_bit6 (a : UInt8) : ((a ||| 0) &&& 0x40 != 0) = (a &&& 0x40 != 0) := sorry
 end Proofs
 end Ppu

@@ -4,7 +4,7 @@ import Challenge.Definitions.CODE.Nes.Cart.Ines
 section
 namespace Nes
 namespace Cart
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- Parsing an iNES header from fewer than 16 bytes always fails. -/
 theorem parse_of_short (b : ByteArray) (hb : b.size < 16) : parse b = none := sorry
 end Cart
 end Nes
@@ -14,7 +14,7 @@ end
 section
 namespace Nes
 namespace Cart
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- Serializing any iNES header produces exactly 16 bytes. -/
 theorem serialize_size (h : Header) : (serialize h).size = 16 := sorry
 end Cart
 end Nes

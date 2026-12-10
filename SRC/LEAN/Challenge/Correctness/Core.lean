@@ -8,7 +8,8 @@ namespace Cpu
 namespace Proofs
 namespace Refinement
 open Nes Nes.Cpu MicroState
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- The micro-operation a cycle-level CPU state runs next is the entry at position pos - 1 of
+    its opcode's micro-program, or the halt operation if that position is out of range. -/
 theorem curOp_eq (ms : MicroState) : ms.curOp = (uops ms.op).getD (ms.pos.toNat - 1) .jamHalt := sorry
 end Refinement
 end Proofs

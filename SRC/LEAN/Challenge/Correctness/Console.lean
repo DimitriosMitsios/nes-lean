@@ -31,7 +31,9 @@ import Challenge.Definitions.SPEC.NesSpec.SPECS_FOR_HUMANS.Correctness.Console
 -- statement from "PROOF/NesProofs/Specs/Console.lean:46-50"
 section
 namespace NesProofs
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- Controllers are read as on the real console: after the game latches them, eight reads return
+    the eight buttons in the standard order and later reads return 1; while the latch is held,
+    reads return the live A button and change nothing. -/
 theorem controllers : NesSpec.controllers := sorry
 end NesProofs
 end

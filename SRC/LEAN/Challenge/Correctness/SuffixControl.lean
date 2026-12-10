@@ -10,7 +10,7 @@ namespace Cpu
 namespace Proofs
 namespace Refinement
 open Nes Nes.Cpu MicroState
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- Writing a byte to one memory address does not change what is read at any different address. -/
 theorem ctl_read_write_ne (m : Mem) (a b : UInt16) (v : UInt8) (hab : a ≠ b) :
     (m.write b v).read a = m.read a := sorry
 end Refinement

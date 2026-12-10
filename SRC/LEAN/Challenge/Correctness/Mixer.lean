@@ -7,7 +7,7 @@ namespace Nes
 namespace Apu
 namespace Proofs
 open Nes.Apu
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- The table of pulse-channel mixer levels has exactly 31 entries. -/
 theorem pulseLevels_length : pulseLevels.length = 31 := sorry
 end Proofs
 end Apu
@@ -20,7 +20,8 @@ namespace Nes
 namespace Apu
 namespace Proofs
 open Nes.Apu
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- The 16-bit pulse mixer lookup table holds exactly the listed pulse level values, so no entry
+    is truncated when stored as a 16-bit number. -/
 theorem pulseTable_levels : pulseTable.toList.map UInt16.toNat = pulseLevels := sorry
 end Proofs
 end Apu
@@ -33,7 +34,8 @@ namespace Nes
 namespace Apu
 namespace Proofs
 open Nes.Apu
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- The 16-bit triangle/noise/DMC mixer lookup table holds exactly the listed level values, so
+    no entry is truncated when stored as a 16-bit number. -/
 theorem tndTable_levels : tndTable.toList.map UInt16.toNat = tndLevels := sorry
 end Proofs
 end Apu

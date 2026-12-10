@@ -7,7 +7,7 @@ namespace Nes
 namespace Ppu
 namespace Proofs
 open Nes.Ppu Nes.Ppu.Bg Nes.Ppu.Loopy
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- Applying a PPU state update n + 1 times equals applying it once and then n more times. -/
 theorem run_succ' (f : State → State) (n : Nat) (s : State) : run f (n + 1) s = run f n (f s) := sorry
 end Proofs
 end Ppu

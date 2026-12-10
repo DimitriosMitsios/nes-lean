@@ -24,7 +24,8 @@ namespace Nes
 namespace System
 namespace Proofs
 open Nes.System Nes.Ppu Nes.Bus
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- Any PPU state agrees with itself on the fields a rendering step must leave alone (dot,
+    scanline, frame parity, sprite memory, its address and the mask register). -/
 theorem Keeps.refl (s : State) : Keeps s s := sorry
 end Proofs
 end System

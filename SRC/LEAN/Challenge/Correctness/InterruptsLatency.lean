@@ -13,7 +13,8 @@ namespace Nes
 namespace Cpu
 namespace Proofs
 open Nes Nes.Cpu IntState MicroState Refinement
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- If every element of an array satisfies a property and the default value also does, then the
+    element read at any index (or the default when out of range) satisfies it. -/
 theorem lat_getD_mem {α} (a : Array α) (i : Nat) (d : α) (P : α → Bool) (h : a.all P = true)
     (hd : P d = true) : P (a.getD i d) = true := sorry
 end Proofs

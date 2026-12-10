@@ -6,7 +6,8 @@ namespace Nes
 namespace Ppu
 namespace Proofs
 open Nes.Ppu Nes.Ppu.State
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- Advancing the PPU model by any number of dots leaves its mask and control registers
+    unchanged. -/
 theorem ticks_rendering (k : Nat) (s : State) :
     (ticks k s).mask = s.mask ∧ (ticks k s).ctrl = s.ctrl := sorry
 end Proofs
